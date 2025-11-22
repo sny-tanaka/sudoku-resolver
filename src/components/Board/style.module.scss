@@ -1,0 +1,50 @@
+@use '@/variables' as var;
+
+.board {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+.block {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var.$black;
+  width: 30%;
+}
+
+.row {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+}
+
+.cell {
+  width: 33.33%;
+  aspect-ratio: 1 / 1;
+  border: 1px solid var.$midGray;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.candidate {
+  font-size: 0.5rem;
+  width: 100%;
+  color: var.$gray;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.candidateNumber {
+  width: 33.33%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

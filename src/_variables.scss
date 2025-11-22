@@ -1,0 +1,30 @@
+// colors
+$black: #000000;
+$gray: #b8b1b1;
+$midGray: #7f8c8d;
+$white: #ffffff;
+$yellow: #f5d76e;
+$orange: #f39c12;
+$red: #e74c3c;
+$green: #2ecc71;
+$blue: #3498db;
+
+// new design colors
+$primary: #2196f3;
+$secondary: #00bcd4;
+$bg-light: #fff8f0;
+$bg-end: #93dae3;
+$card-bg: #ffffff;
+$text-dark: #2c3e50;
+$shadow-light: rgba(0, 0, 0, 0.1);
+$shadow-medium: rgba(0, 0, 0, 0.15);
+
+// responsive
+$breakpoint: (
+  sp: 'screen and (max-width: 991px)',
+);
+@mixin media($bp) {
+  @media #{map-get($breakpoint, $bp)} {
+    @content;
+  }
+}

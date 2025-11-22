@@ -1,0 +1,12 @@
+{
+  "files": {
+    "main.css": "/sudoku-resolver/static/css/main.6c572248.css",
+    "main.js": "/sudoku-resolver/static/js/main.fa00bceb.js",
+    "static/js/27.57bd240e.chunk.js": "/sudoku-resolver/static/js/27.57bd240e.chunk.js",
+    "index.html": "/sudoku-resolver/index.html"
+  },
+  "entrypoints": [
+    "static/css/main.6c572248.css",
+    "static/js/main.fa00bceb.js"
+  ]
+}
