@@ -1,0 +1,42 @@
+name: test
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+
+jobs:
+  test:
+    name: Test0
+    runs-on: ubuntu-latest
+    concurrency:
+      group: test
+      cancel-in-progress: false
+    strategy:
+      matrix:
+        test: [test1, test2, test3]
+    steps:
+      - name: Test
+        run: |
+          sleep 30
+          echo "test: ${{ matrix.test }}"
+  test4:
+    name: Test4
+    runs-on: ubuntu-latest
+    concurrency:
+      group: test
+      cancel-in-progress: false
+    needs: [test]
+    steps:
+      - name: Test
+        run: |
+          sleep 30
+  test5:
+    name: Test5
+    runs-on: ubuntu-latest
+    concurrency:
+      group: test
+      cancel-in-progress: false
+    needs: [test4]
+    steps:
+      - name: Test
+        run: |
+          sleep 30
