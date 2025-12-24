@@ -1,0 +1,58 @@
+name: test
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+
+jobs:
+  test1:
+    name: Test1
+    runs-on: ubuntu-latest
+    concurrency:
+      group: test
+      cancel-in-progress: false
+    steps:
+      - name: Test
+        run: |
+          sleep 30
+  test2:
+    name: Test2
+    runs-on: ubuntu-latest
+    concurrency:
+      group: test
+      cancel-in-progress: false
+    steps:
+      - name: Test
+        run: |
+          sleep 30
+  test3:
+    name: Test3
+    runs-on: ubuntu-latest
+    concurrency:
+      group: test
+      cancel-in-progress: false
+    steps:
+      - name: Test
+        run: |
+          sleep 30
+  test4:
+    name: Test4
+    runs-on: ubuntu-latest
+    concurrency:
+      group: test
+      cancel-in-progress: false
+    needs: [test1, test2, test3]
+    steps:
+      - name: Test
+        run: |
+          sleep 30
+  test5:
+    name: Test5
+    runs-on: ubuntu-latest
+    concurrency:
+      group: test
+      cancel-in-progress: false
+    needs: [test4]
+    steps:
+      - name: Test
+        run: |
+          sleep 30
